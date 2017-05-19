@@ -1,2 +1,2 @@
 # poke-freak!!
-![](../image/poke-freak-title.png)
+![](image/poke-freak-title.png)
